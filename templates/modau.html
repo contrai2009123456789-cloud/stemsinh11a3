@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='modau.css') }}">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="cacnutdieuhuong"> 
+            <a href="#">Lời nói đầu</a>
+            <a href="#">Hướng dẫn sử dụng</a>
+
+            <div class="dropdown">
+                <a href="#" class="dropbtn">Phân tích</a>
+                <div class="dropdown-content">
+                    <a href="{{ url_for('trang_chinh_anh') }}">Phân tích hình ảnh</a>
+                    <a href="{{ url_for('trang_chinh_trieuchung') }}">Phân tích triệu chứng</a>
+                </div>
+            </div>
+        </nav>
+    </header> 
+
+    <main>
+        <div class="intro">
+            <p>
+                Chào mừng bạn đến với nền tảng hỗ trợ học tập Sinh học lớp 11 hiện đại. 
+                Bằng việc kết hợp kiến thức sinh học về quang hợp và dinh dưỡng khoáng với 
+                công nghệ nhận diện hình ảnh, chúng tôi cung cấp giải pháp phân tích màu sắc 
+                lá cây chính xác, giúp dự đoán sớm các triệu chứng bệnh lý và thiếu hụt vi chất. 
+                Khám phá ngay để hiểu hơn về ngôn ngữ của loài cây!
+            </p>
+        </div>
+    </main>      
+
+</body>
+</html>
